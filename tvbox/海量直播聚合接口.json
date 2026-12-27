@@ -1,79 +1,13 @@
 {
   "lives": [
     {
-      "name": "Guovin",
-      "url": "https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/result.m3u",
-      "ua": "",
-      "source": "X4菠菜pro"
+      "name": "综合",
+      "url": "http://193.123.86.190:14888/TV/iptv.php",
+      "ua": "bingcha/1.1 (mianfeifenxiang)",
+      "source": "挺好"
     },
     {
       "name": "Kimentanm",
-      "url": "https://down.nigx.cn/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
-      "ua": "",
-      "source": "嗷呜3线"
-    },
-    {
-      "name": "综合直播",
-      "url": "http://193.123.86.190:14888/TV/iptv.php",
-      "ua": "bingcha/1.1 (mianfeifenxiang) ",
-      "source": "嗷呜3线"
-    },
-    {
-      "name": "虎牙一起看",
-      "url": "https://sub.ottiptv.cc/huyayqk.m3u",
-      "ua": "okHttp/Mod-1.5.0.0",
-      "source": "嗷呜3线"
-    },
-    {
-      "name": "斗鱼一起看",
-      "url": "https://sub.ottiptv.cc/douyuyqk.m3u",
-      "ua": "okHttp/Mod-1.5.0.0",
-      "source": "嗷呜3线"
-    },
-    {
-      "name": "B站直播",
-      "url": "https://sub.ottiptv.cc/bililive.m3u",
-      "ua": "okHttp/Mod-1.5.0.0",
-      "source": "嗷呜3线"
-    },
-    {
-      "name": "YY轮播",
-      "url": "https://sub.ottiptv.cc/yylunbo.m3u",
-      "ua": "okHttp/Mod-1.5.0.0",
-      "source": "嗷呜3线"
-    },
-    {
-      "name": "superiptv",
-      "url": "http://127.0.0.1:5266/iptv.m3u",
-      "ua": "",
-      "source": "摸鱼6线"
-    },
-    {
-      "name": "🍬移动🍬",
-      "url": "https://gh-proxy.com/raw.githubusercontent.com/zhoujck/config/main/ext/移动",
-      "ua": "okhttp/3.15",
-      "source": "周J"
-    },
-    {
-      "name": "🍬联通🍬",
-      "url": "https://gh-proxy.com/raw.githubusercontent.com/zhoujck/config/main/ext/联通",
-      "ua": "okhttp/3.15",
-      "source": "周J"
-    },
-    {
-      "name": "🍬电信🍬",
-      "url": "https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
-      "ua": "okhttp/3.15",
-      "source": "周J"
-    },
-    {
-      "name": "🍬优选🍬",
-      "url": "https://gh-proxy.com/raw.githubusercontent.com/zhoujck/config/main/ext/live.txt",
-      "ua": "okhttp/3.15",
-      "source": "周J"
-    },
-    {
-      "name": "Kimentanm1线",
       "url": "https://ztha.top/TVBox/lib/iptv.m3u",
       "ua": "",
       "source": "挺好"
@@ -91,52 +25,130 @@
       "source": "挺好"
     },
     {
-      "name": "虎牙一起看1线",
+      "name": "虎牙一起看",
       "url": "https://ztha.top/TVBox/lib/huyayqk.m3u",
       "ua": "okHttp/Mod-1.5.0.0",
       "source": "挺好"
     },
     {
-      "name": "斗鱼一起看1线",
+      "name": "斗鱼一起看",
       "url": "https://ztha.top/TVBox/lib/douyuyqk.m3u",
       "ua": "okHttp/Mod-1.5.0.0",
       "source": "挺好"
     },
     {
-      "name": "YY轮播1线",
+      "name": "YY轮播",
       "url": "https://ztha.top/TVBox/lib/yylunbo.m3u",
       "ua": "okHttp/Mod-1.5.0.0",
       "source": "挺好"
     },
     {
-      "name": "IPv4",
-      "url": "http://101.200.122.188/66",
-      "ua": "okhttp/3.12.13",
-      "source": "凯弟3线"
+      "name": "Guovin",
+      "url": "https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/result.m3u",
+      "ua": "",
+      "source": "X4更新专用接口"
     },
     {
-      "name": "本地live文件",
-      "url": "http://127.0.0.1:9978/file/XYQTVBox/live.txt",
+      "name": "📡咪咕直播",
+      "url": "http://139.224.44.53:1234",
       "ua": "",
-      "source": "高天流云_XYQ"
+      "source": "集多3线"
     },
     {
-      "name": "FMM_IPV6",
-      "url": "https://m3u.ibert.me/txt/fmml_ipv6.txt",
+      "name": "📡咪咕直播2",
+      "url": "http://psp1000.asuscomm.com:1234",
       "ua": "",
-      "source": "高天流云_XYQ"
+      "source": "集多3线"
+    },
+    {
+      "name": "📡咪咕直播3",
+      "url": "http://117.72.81.53:3000",
+      "ua": "",
+      "source": "集多3线"
+    },
+    {
+      "name": "📡虎牙",
+      "url": "https://sub.ottiptv.cc/huyayqk.m3u",
+      "ua": "",
+      "source": "集多3线"
+    },
+    {
+      "name": "📡斗鱼",
+      "url": "https://sub.ottiptv.cc/douyuyqk.m3u",
+      "ua": "",
+      "source": "集多3线"
+    },
+    {
+      "name": "📡YY",
+      "url": "https://sub.ottiptv.cc/yylunbo.m3u",
+      "ua": "",
+      "source": "集多3线"
+    },
+    {
+      "name": "📡BL",
+      "url": "https://sub.ottiptv.cc/bililive.m3u",
+      "ua": "",
+      "source": "集多3线"
+    },
+    {
+      "name": "superiptv",
+      "url": "http://127.0.0.1:5266/iptv.m3u",
+      "ua": "",
+      "source": "摸鱼"
+    },
+    {
+      "name": "初秋语",
+      "url": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/list.txt",
+      "ua": "",
+      "source": "高天流云js"
+    },
+    {
+      "name": "Ray",
+      "url": "https://github.moeyy.xyz/https://raw.githubusercontent.com/dxawi/0/main/tvlive.txt",
+      "ua": "",
+      "source": "高天流云js"
+    },
+    {
+      "name": "心魔",
+      "url": "https://raw.gitmirror.com/yw88075/tvbox/main/live.txt",
+      "ua": "",
+      "source": "心魔"
+    },
+    {
+      "name": "Yoursmile",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/live.txt",
+      "ua": "okhttp/3.15",
+      "source": "南风"
+    },
+    {
+      "name": "Kimentanm1线",
+      "url": "https://down.nigx.cn/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+      "ua": "",
+      "source": "王二小2线"
+    },
+    {
+      "name": "南风直播源",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/live.txt",
+      "ua": "okhttp/3.15",
+      "source": "健康家用"
     },
     {
       "name": "Supprise",
       "url": "http://gh-proxy.org/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
       "ua": "",
-      "source": "饭太硬3线"
+      "source": "饭太硬2线"
     },
     {
       "name": "Kimentanm2线",
       "url": "https://ghproxy.net/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
       "ua": "",
-      "source": "饭太硬3线"
+      "source": "饭太硬2线"
+    },
+    {
+      "name": "直播",
+      "url": "http://home.jundie.top:81/Cat/tv/live.txt",
+      "ua": "",
+      "source": "俊宇"
     },
     {
       "name": "范明明",
@@ -157,19 +169,19 @@
       "source": "真六"
     },
     {
-      "name": "虎牙一起看2线",
+      "name": "虎牙一起看1线",
       "url": "https://9877.kstore.space/Live/huyayqk.m3u",
       "ua": "okhttp/3.15",
       "source": "真六"
     },
     {
-      "name": "斗鱼一起看2线",
+      "name": "斗鱼一起看1线",
       "url": "https://9877.kstore.space/Live/douyuyqk.m3u",
       "ua": "okhttp/3.15",
       "source": "真六"
     },
     {
-      "name": "YY轮播2线",
+      "name": "YY轮播1线",
       "url": "https://9877.kstore.space/Live/yylunbo.m3u",
       "ua": "okhttp/3.15",
       "source": "真六"
@@ -193,52 +205,130 @@
       "source": "真六"
     },
     {
-      "name": "直播",
-      "url": "http://home.jundie.top:81/Cat/tv/live.txt",
+      "name": "cluntop",
+      "url": "https://clun.top/lib/iptv.m3u",
       "ua": "",
-      "source": "俊宇"
+      "source": "clun"
     },
     {
-      "name": "📡央视频",
-      "url": "https://mpimg.cn/down.php/caac7a6dae8f835257a11e7a11291bf2.txt",
-      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.8066.0 Safari/537.36",
-      "source": "小米"
-    },
-    {
-      "name": "经典电视剧",
-      "url": "https://wp.kayyw.com/f/XOpgIZ/%E7%BB%8F%E5%85%B8%E7%94%B5%E8%A7%86%E5%89%A7.txt",
+      "name": "cluntop_test",
+      "url": "https://clun.top/lib/iptv_test.m3u",
       "ua": "",
-      "source": "哈吉米"
+      "source": "clun"
     },
     {
-      "name": "yuan",
-      "url": "http://wangziduoqing.com/yuan/zb.txt",
+      "name": "歌手直播",
+      "url": "https://mgtv.ottiptv.cc/mglist.m3u",
       "ua": "",
-      "source": "哈吉米"
+      "source": "clun"
     },
     {
-      "name": "应该能看",
+      "name": "Kimentanm3线",
+      "url": "https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+      "ua": "",
+      "source": "clun"
+    },
+    {
+      "name": "wqwqwq",
+      "url": "https://la1.wqwqwq.sbs/tv.m3u",
+      "ua": "",
+      "source": "clun"
+    },
+    {
+      "name": "YanG",
+      "url": "https://https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u",
+      "ua": "",
+      "source": "clun"
+    },
+    {
+      "name": "suxuang",
+      "url": "https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u",
+      "ua": "",
+      "source": "clun"
+    },
+    {
+      "name": "Guovin1线",
+      "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u",
+      "ua": "",
+      "source": "clun"
+    },
+    {
+      "name": "mlzlzj",
+      "url": "https://raw.githubusercontent.com/mlzlzj/TV/main/output/result.m3u",
+      "ua": "",
+      "source": "clun"
+    },
+    {
+      "name": "gambiarras",
+      "url": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
+      "ua": "",
+      "source": "clun"
+    },
+    {
+      "name": "epg.pw All",
+      "url": "https://m3u.002397.xyz/all.m3u",
+      "ua": "",
+      "source": "clun"
+    },
+    {
+      "name": "iptv.org All",
+      "url": "https://m3u.002397.xyz/o_all.m3u",
+      "ua": "",
+      "source": "clun"
+    },
+    {
+      "name": "🍬移动🍬",
+      "url": "https://gh-proxy.com/raw.githubusercontent.com/zhoujck/config/main/ext/移动",
+      "ua": "okhttp/3.15",
+      "source": "周J"
+    },
+    {
+      "name": "🍬联通🍬",
+      "url": "https://gh-proxy.com/raw.githubusercontent.com/zhoujck/config/main/ext/联通",
+      "ua": "okhttp/3.15",
+      "source": "周J"
+    },
+    {
+      "name": "🍬优选🍬",
+      "url": "https://gh-proxy.com/raw.githubusercontent.com/zhoujck/config/main/ext/live.txt",
+      "ua": "okhttp/3.15",
+      "source": "周J"
+    },
+    {
+      "name": "线路1",
+      "url": "http://iptv.ruyitv.cc/m3u/tv.txt",
+      "ua": "okhttp/3.15,AptvPlayer/1.4.1,Mozilla/5.0",
+      "source": "星微Vip"
+    },
+    {
+      "name": "线路3",
       "url": "https://gh-proxy.org/raw.githubusercontent.com/vinkerq/iptv-api/refs/heads/master/iptv.txt",
       "ua": "",
-      "source": "哈吉米"
+      "source": "星微Vip"
     },
     {
-      "name": "风云试看",
-      "url": "http://iptv.4666888.xyz/FYTV.txt",
-      "ua": "",
-      "source": "哈吉米"
+      "name": "线路5",
+      "url": "https://7337.kstore.vip/xw/lib/Yoursmile.txt",
+      "ua": "okhttp/3.15",
+      "source": "星微Vip"
     },
     {
-      "name": "尘墨",
-      "url": "https://52xiaobai.cn/ceshi/zb.php",
+      "name": "线路6",
+      "url": "https://7337.kstore.vip/xw/lib/平台直播.txt",
       "ua": "",
-      "source": "哈吉米"
+      "source": "星微Vip"
     },
     {
-      "name": "live",
-      "url": "https://pan.shangui.cc/f/xamXtZ/%E5%87%AF%E5%BC%9F.txt",
+      "name": "本地live文件",
+      "url": "http://127.0.0.1:9978/file/XYQTVBox/live.txt",
       "ua": "",
-      "source": "凯弟1线"
+      "source": "高天流云_XYQ"
+    },
+    {
+      "name": "FMM_IPV6",
+      "url": "https://m3u.ibert.me/txt/fmml_ipv6.txt",
+      "ua": "",
+      "source": "高天流云_XYQ"
     },
     {
       "name": "BMCH",
@@ -265,13 +355,13 @@
       "source": "东篱"
     },
     {
-      "name": "Kimentanm3线",
+      "name": "Kimentanm4线",
       "url": "https://gh.llkk.cc/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
       "ua": "",
       "source": "东篱"
     },
     {
-      "name": "综合直播1线",
+      "name": "综合直播",
       "url": "https://ds65.tv1288.xyz",
       "ua": "bingcha/1.1 (mianfeifenxiang) ",
       "source": "东篱"
@@ -313,100 +403,40 @@
       "source": "东篱"
     },
     {
-      "name": "YanG",
+      "name": "YanG1线",
       "url": "https://gh-proxy.org/https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u",
       "ua": "",
       "source": "东篱"
     },
     {
-      "name": "suxuang",
+      "name": "suxuang1线",
       "url": "https://gh-proxy.org/https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u",
       "ua": "",
       "source": "东篱"
     },
     {
-      "name": "live1线",
-      "url": "http://xhztv.top/xhz/live.txt",
-      "ua": "okhttp/3.15",
-      "source": "聚玩"
-    },
-    {
-      "name": "Kimentanm4线",
-      "url": "https://gh-proxy.com/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+      "name": "经典电视剧",
+      "url": "https://wp.kayyw.com/f/XOpgIZ/%E7%BB%8F%E5%85%B8%E7%94%B5%E8%A7%86%E5%89%A7.txt",
       "ua": "",
-      "source": "潇洒"
+      "source": "哈吉米"
     },
     {
-      "name": "cluntop",
-      "url": "https://clun.top/lib/iptv.m3u",
+      "name": "yuan",
+      "url": "http://wangziduoqing.com/yuan/zb.txt",
       "ua": "",
-      "source": "clun"
+      "source": "哈吉米"
     },
     {
-      "name": "cluntop_test",
-      "url": "https://clun.top/lib/iptv_test.m3u",
+      "name": "风云试看",
+      "url": "http://iptv.4666888.xyz/FYTV.txt",
       "ua": "",
-      "source": "clun"
+      "source": "哈吉米"
     },
     {
-      "name": "歌手直播",
-      "url": "https://mgtv.ottiptv.cc/mglist.m3u",
+      "name": "尘墨",
+      "url": "https://52xiaobai.cn/ceshi/zb.php",
       "ua": "",
-      "source": "clun"
-    },
-    {
-      "name": "wqwqwq",
-      "url": "https://la1.wqwqwq.sbs/tv.m3u",
-      "ua": "",
-      "source": "clun"
-    },
-    {
-      "name": "YanG1线",
-      "url": "https://https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u",
-      "ua": "",
-      "source": "clun"
-    },
-    {
-      "name": "suxuang1线",
-      "url": "https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u",
-      "ua": "",
-      "source": "clun"
-    },
-    {
-      "name": "Guovin1线",
-      "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u",
-      "ua": "",
-      "source": "clun"
-    },
-    {
-      "name": "mlzlzj",
-      "url": "https://raw.githubusercontent.com/mlzlzj/TV/main/output/result.m3u",
-      "ua": "",
-      "source": "clun"
-    },
-    {
-      "name": "gambiarras",
-      "url": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
-      "ua": "",
-      "source": "clun"
-    },
-    {
-      "name": "epg.pw All",
-      "url": "https://m3u.002397.xyz/all.m3u",
-      "ua": "",
-      "source": "clun"
-    },
-    {
-      "name": "iptv.org All",
-      "url": "https://m3u.002397.xyz/o_all.m3u",
-      "ua": "",
-      "source": "clun"
-    },
-    {
-      "name": "Yoursmile",
-      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/live.txt",
-      "ua": "okhttp/3.15",
-      "source": "南风2线"
+      "source": "哈吉米"
     },
     {
       "name": "咪咕",
@@ -469,52 +499,10 @@
       "source": "小马"
     },
     {
-      "name": "线路1",
-      "url": "http://iptv.ruyitv.cc/m3u/tv.txt",
-      "ua": "okhttp/3.15,AptvPlayer/1.4.1,Mozilla/5.0",
-      "source": "星微Vip"
-    },
-    {
-      "name": "线路5",
-      "url": "https://7337.kstore.vip/xw/lib/Yoursmile.txt",
-      "ua": "okhttp/3.15",
-      "source": "星微Vip"
-    },
-    {
-      "name": "线路6",
-      "url": "https://7337.kstore.vip/xw/lib/平台直播.txt",
+      "name": "Kimentanm5线",
+      "url": "https://gh-proxy.com/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
       "ua": "",
-      "source": "星微Vip"
-    },
-    {
-      "name": "📡咪咕直播",
-      "url": "http://139.224.44.53:1234",
-      "ua": "",
-      "source": "集多3线"
-    },
-    {
-      "name": "📡咪咕直播2",
-      "url": "http://psp1000.asuscomm.com:1234",
-      "ua": "",
-      "source": "集多3线"
-    },
-    {
-      "name": "📡咪咕直播3",
-      "url": "http://117.72.81.53:3000",
-      "ua": "",
-      "source": "集多3线"
-    },
-    {
-      "name": "南风直播源",
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/live.txt",
-      "ua": "okhttp/3.15",
-      "source": "健康家用"
-    },
-    {
-      "name": "心魔",
-      "url": "https://raw.gitmirror.com/yw88075/tvbox/main/live.txt",
-      "ua": "",
-      "source": "心魔"
+      "source": "潇洒"
     },
     {
       "name": "政治时事",
@@ -529,16 +517,22 @@
       "source": "老张"
     },
     {
-      "name": "初秋语",
-      "url": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/list.txt",
+      "name": "live",
+      "url": "https://pan.shangui.cc/f/xamXtZ/%E5%87%AF%E5%BC%9F.txt",
       "ua": "",
-      "source": "高天流云js"
+      "source": "凯弟1线"
     },
     {
-      "name": "Ray",
-      "url": "https://github.moeyy.xyz/https://raw.githubusercontent.com/dxawi/0/main/tvlive.txt",
-      "ua": "",
-      "source": "高天流云js"
+      "name": "IPv4",
+      "url": "http://101.200.122.188/66",
+      "ua": "okhttp/3.12.13",
+      "source": "凯弟3线"
+    },
+    {
+      "name": "📡央视频",
+      "url": "https://mpimg.cn/down.php/caac7a6dae8f835257a11e7a11291bf2.txt",
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.8066.0 Safari/537.36",
+      "source": "小米"
     }
   ]
 }
