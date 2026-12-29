@@ -41,9 +41,9 @@
     },
     {
       "key": "华数",
-      "name": "🌀华数┃1920",
+      "name": "星华｜星源",
       "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/IY-CPU/IY/main/lib/华数.py",
+      "api": "https://11405.kstore.space/xiaye/js/华数TV.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -68,36 +68,36 @@
     },
     {
       "key": "星芽短剧",
-      "name": "🎬星芽┃短剧",
+      "name": "🌟丨星芽丨短剧",
       "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/IY-CPU/IY/main/lib/星芽短剧.py",
+      "api": "https://chigua.eu.org/py/星芽短剧.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
     },
     {
       "key": "爱听音乐",
-      "name": "📻爱听┃音乐",
+      "name": "📻爱听｜音乐",
       "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/IY-CPU/IY/main/lib/爱听音乐.py",
+      "api": "https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/爱听音乐.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
     },
     {
       "key": "网络直播",
-      "name": "📺网络┃点播",
+      "name": "🌇｜网络｜直播",
       "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/IY-CPU/IY/main/lib/网络直播.py",
+      "api": "https://chigua.eu.org/py/网络直播.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
     },
     {
       "key": "哔哩直播",
-      "name": "📺哔哩┃点播",
+      "name": "哔哩｜直播",
       "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/IY-CPU/IY/main/lib/哔哩直播.py",
+      "api": "https://git.yylx.win/raw.githubusercontent.com/PizazzGY/NewTVBox/main/webcast/py/BLZB.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
