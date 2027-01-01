@@ -41,9 +41,9 @@
     },
     {
       "key": "华数",
-      "name": "星华｜星源",
+      "name": "🦐华数",
       "type": 3,
-      "api": "https://11405.kstore.space/xiaye/js/华数TV.py",
+      "api": "https://pan.vron.cn/down.php/10b39f7bc2521aea8a4a091a0d86e2da.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -59,18 +59,18 @@
     },
     {
       "key": "七星短剧",
-      "name": "🎬七星丨短剧",
+      "name": "🌟丨七星丨短剧",
       "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/IY-CPU/IY/main/lib/qxdj.py",
+      "api": "https://mpimg.cn/down.php/48e9d346cdf6da376c53136693bec95a.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
     },
     {
       "key": "星芽短剧",
-      "name": "🌟丨星芽丨短剧",
+      "name": "星芽｜短剧",
       "type": 3,
-      "api": "https://chigua.eu.org/py/星芽短剧.py",
+      "api": "https://git.yylx.win/raw.githubusercontent.com/PizazzGY/NewTVBox/main/movie/py/XYDJ.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -464,9 +464,9 @@
     },
     {
       "key": "瓜子影视",
-      "name": "瓜子｜影视",
+      "name": "💥｜瓜子 | 影视",
       "type": 3,
-      "api": "https://11405.kstore.space/xiaye/js/瓜子.py",
+      "api": "https://chigua.eu.org/py/瓜子影视.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
